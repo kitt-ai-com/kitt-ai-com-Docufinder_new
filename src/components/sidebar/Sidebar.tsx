@@ -1,6 +1,5 @@
 import { useState, memo } from "react";
 import { ChevronLeft, ChevronRight, Plus, Clock, Folder, Trash2, Bookmark } from "lucide-react";
-import { invoke } from "@tauri-apps/api/core";
 import { FolderTree } from "./FolderTree";
 import { RecentSearches } from "./RecentSearches";
 import { SuggestedFolders } from "./SuggestedFolders";
@@ -290,22 +289,7 @@ export const Sidebar = memo(function Sidebar({
                   style={{ color: "var(--color-sidebar-muted)" }}
                 >
                   <p className="text-[10.5px] whitespace-nowrap">
-                    &copy; 2025&ndash;2026 딴짓하는 류주임
-                  </p>
-                  <a
-                    href="#"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      invoke("open_url", { url: "https://www.threads.net/@chris_gomdori" });
-                    }}
-                    className="text-[11px] font-semibold tracking-tight transition-colors hover:underline whitespace-nowrap"
-                    style={{ color: "var(--color-accent)" }}
-                    aria-label="Threads @chris_gomdori 열기"
-                  >
-                    @chris_gomdori
-                  </a>
-                  <p className="text-[9.5px] tracking-tight whitespace-nowrap opacity-80">
-                    AI.Do <span className="opacity-60">·</span> 서울특별시 광진구청
+                    &copy; kitt AI &middot; All rights reserved
                   </p>
                 </div>
               </Tooltip>
